@@ -1,0 +1,601 @@
+Order_ID,Order_Distance_KM,Preparation_Time_Min,Traffic_Level,Weather,Order_Hour,Courier_Experience_Months,Vehicle_Type,Day_Type,Order_Size,Restaurant_Workload,Delivery_Status
+FD20001,13.6,8,Medium,Clear,17,54,Bicycle,Weekday,Regular,Medium,On Time
+FD20002,5.1,19,Low,Rainy,21,25,Bicycle,Weekday,Regular,Medium,On Time
+FD20003,6.6,11,High,Clear,15,21,Scooter,Weekday,Combo,Low,On Time
+FD20004,3.8,20,High,Rainy,12,45,Scooter,Weekday,Combo,Low,Delayed
+FD20005,6.6,26,High,Rainy,12,14,Bike,Weekend,Regular,Medium,Delayed
+FD20006,1.0,17,Low,Clear,13,10,Bike,Weekday,Combo,Medium,On Time
+FD20007,4.8,23,High,Clear,16,45,Scooter,Weekday,Regular,Low,Delayed
+FD20008,14.0,30,High,Rainy,21,35,Bike,Weekday,Regular,High,Delayed
+FD20009,12.6,16,Medium,Clear,21,17,Bike,Weekday,Regular,High,Delayed
+FD20010,0.9,26,Low,Clear,21,25,Bike,Weekend,Regular,Medium,On Time
+FD20011,15.4,9,Medium,Clear,22,45,Scooter,Weekday,Regular,Medium,On Time
+FD20012,15.1,19,High,Clear,20,22,Bike,Weekday,Large,Medium,Delayed
+FD20013,6.8,6,Medium,Clear,10,24,Bike,Weekday,Large,High,Delayed
+FD20014,1.8,21,Medium,Clear,11,49,Scooter,Weekday,Large,Low,On Time
+FD20015,1.0,33,Low,Clear,13,11,Bike,Weekday,Regular,Medium,On Time
+FD20016,2.3,13,Medium,Rainy,14,36,Bicycle,Weekday,Combo,Medium,Delayed
+FD20017,4.4,14,High,Clear,22,35,Scooter,Weekday,Regular,Low,On Time
+FD20018,9.4,9,Medium,Clear,14,6,Scooter,Weekday,Combo,High,Delayed
+FD20019,13.1,19,Medium,Clear,19,44,Scooter,Weekend,Combo,High,Delayed
+FD20020,15.9,5,Medium,Clear,17,44,Bike,Weekday,Combo,Medium,On Time
+FD20021,13.4,7,Low,Clear,10,48,Bike,Weekday,Regular,High,On Time
+FD20022,1.5,27,Medium,Clear,18,30,Scooter,Weekday,Regular,Medium,On Time
+FD20023,17.1,16,Low,Clear,19,9,Bicycle,Weekday,Combo,Low,Delayed
+FD20024,8.6,32,Low,Clear,13,27,Bike,Weekday,Combo,Medium,Delayed
+FD20025,14.1,20,High,Clear,19,41,Bike,Weekend,Regular,High,Delayed
+FD20026,7.0,23,Low,Clear,22,5,Bike,Weekday,Regular,Medium,On Time
+FD20027,6.0,31,Low,Clear,18,17,Scooter,Weekend,Regular,High,Delayed
+FD20028,3.3,16,High,Rainy,11,12,Bicycle,Weekday,Regular,High,Delayed
+FD20029,17.9,34,Low,Clear,19,27,Bike,Weekday,Regular,Low,Delayed
+FD20030,13.6,7,Medium,Clear,22,21,Scooter,Weekday,Large,Low,On Time
+FD20031,6.5,5,Medium,Rainy,22,17,Bicycle,Weekday,Combo,Low,On Time
+FD20032,4.5,14,Medium,Clear,18,47,Bike,Weekend,Regular,Low,On Time
+FD20033,8.9,5,Medium,Rainy,14,5,Scooter,Weekend,Regular,Low,Delayed
+FD20034,11.4,27,Medium,Clear,17,57,Scooter,Weekday,Regular,Low,On Time
+FD20035,11.7,33,High,Clear,15,15,Bike,Weekday,Regular,High,Delayed
+FD20036,16.0,23,Medium,Rainy,22,39,Scooter,Weekday,Large,Low,Delayed
+FD20037,12.0,15,Medium,Clear,14,17,Scooter,Weekday,Combo,Low,Delayed
+FD20038,4.7,8,Low,Clear,19,17,Bike,Weekday,Regular,High,On Time
+FD20039,5.2,9,Medium,Clear,21,4,Scooter,Weekend,Regular,Medium,On Time
+FD20040,8.1,14,Medium,Clear,16,58,Scooter,Weekday,Regular,Medium,Delayed
+FD20041,8.2,17,Medium,Clear,21,42,Bike,Weekday,Regular,Medium,On Time
+FD20042,10.8,25,Medium,Clear,22,4,Bike,Weekday,Regular,Low,Delayed
+FD20043,6.4,35,Medium,Rainy,10,43,Bike,Weekday,Large,Medium,Delayed
+FD20044,1.7,33,High,Rainy,17,38,Bike,Weekday,Regular,Medium,Delayed
+FD20045,8.0,16,High,Clear,20,56,Scooter,Weekday,Large,Low,Delayed
+FD20046,13.0,5,Medium,Rainy,19,49,Bike,Weekday,Regular,Low,On Time
+FD20047,3.2,6,Low,Clear,16,39,Bike,Weekday,Large,Low,On Time
+FD20048,6.7,33,High,Clear,17,13,Scooter,Weekday,Large,Medium,Delayed
+FD20049,8.3,21,Low,Rainy,16,45,Bicycle,Weekend,Regular,High,Delayed
+FD20050,3.7,13,Medium,Clear,12,39,Scooter,Weekend,Regular,Low,On Time
+FD20051,6.9,28,High,Clear,22,18,Bike,Weekday,Regular,Medium,Delayed
+FD20052,16.1,16,Medium,Clear,19,4,Scooter,Weekday,Regular,Medium,Delayed
+FD20053,16.3,8,Medium,Rainy,19,16,Scooter,Weekday,Regular,High,Delayed
+FD20054,12.5,16,Medium,Clear,21,39,Bike,Weekday,Regular,Medium,Delayed
+FD20055,7.6,34,Low,Clear,18,7,Scooter,Weekday,Regular,Medium,Delayed
+FD20056,3.1,27,Low,Clear,15,60,Bike,Weekday,Regular,Medium,On Time
+FD20057,17.0,9,Medium,Clear,19,48,Bike,Weekday,Regular,High,On Time
+FD20058,11.5,17,Medium,Stormy,17,29,Bike,Weekday,Large,Low,Delayed
+FD20059,5.1,16,Medium,Rainy,10,4,Bike,Weekday,Regular,Medium,On Time
+FD20060,10.1,9,Medium,Clear,17,57,Bicycle,Weekday,Regular,Medium,Delayed
+FD20061,16.4,6,Medium,Clear,14,17,Bike,Weekday,Large,Medium,Delayed
+FD20062,11.3,19,Low,Clear,13,51,Bicycle,Weekday,Regular,Medium,Delayed
+FD20063,8.7,32,High,Rainy,22,24,Bike,Weekday,Regular,High,Delayed
+FD20064,16.5,18,Medium,Rainy,15,33,Bike,Weekday,Regular,Medium,Delayed
+FD20065,9.8,13,Low,Clear,18,52,Bike,Weekday,Combo,Medium,On Time
+FD20066,17.6,21,Medium,Clear,21,60,Scooter,Weekday,Regular,Medium,Delayed
+FD20067,11.8,20,High,Clear,10,25,Bike,Weekday,Combo,High,Delayed
+FD20068,2.8,33,Low,Rainy,13,8,Bicycle,Weekend,Regular,Medium,Delayed
+FD20069,5.2,27,Medium,Rainy,19,35,Scooter,Weekend,Large,Low,Delayed
+FD20070,8.1,23,High,Clear,11,4,Bike,Weekday,Regular,High,Delayed
+FD20071,16.1,34,Medium,Clear,21,50,Bicycle,Weekday,Regular,Medium,Delayed
+FD20072,11.3,27,Medium,Clear,16,29,Bike,Weekday,Regular,Low,Delayed
+FD20073,12.8,28,Low,Clear,21,20,Bike,Weekday,Regular,Medium,On Time
+FD20074,14.9,26,Low,Clear,17,23,Bike,Weekday,Regular,Medium,Delayed
+FD20075,11.0,30,High,Clear,18,45,Bike,Weekday,Regular,Medium,Delayed
+FD20076,5.2,20,Medium,Clear,21,54,Bike,Weekday,Regular,High,Delayed
+FD20077,1.0,13,Low,Clear,17,12,Scooter,Weekday,Combo,High,Delayed
+FD20078,1.7,18,High,Rainy,22,45,Bike,Weekday,Regular,Medium,On Time
+FD20079,14.2,10,Low,Clear,19,60,Bike,Weekday,Regular,Low,On Time
+FD20080,4.2,15,Low,Clear,14,59,Bike,Weekday,Regular,Medium,On Time
+FD20081,9.6,32,Medium,Rainy,22,46,Bike,Weekday,Regular,Medium,Delayed
+FD20082,11.2,27,Medium,Clear,16,32,Scooter,Weekday,Large,Medium,Delayed
+FD20083,15.3,27,Medium,Clear,11,12,Bike,Weekend,Regular,Medium,Delayed
+FD20084,1.1,6,Low,Clear,12,26,Bike,Weekday,Combo,Medium,On Time
+FD20085,13.3,19,Low,Clear,11,58,Scooter,Weekday,Combo,High,Delayed
+FD20086,11.4,7,Medium,Clear,16,36,Bike,Weekday,Regular,Low,Delayed
+FD20087,17.0,9,Medium,Clear,11,50,Scooter,Weekday,Large,High,Delayed
+FD20088,14.7,13,Low,Clear,16,28,Bicycle,Weekday,Regular,High,Delayed
+FD20089,7.0,16,Medium,Rainy,21,3,Bike,Weekday,Large,Low,Delayed
+FD20090,3.5,21,Medium,Clear,15,29,Bike,Weekend,Regular,Medium,Delayed
+FD20091,2.9,12,Medium,Rainy,22,18,Bike,Weekday,Regular,Medium,On Time
+FD20092,1.7,23,Medium,Clear,11,16,Scooter,Weekday,Large,Medium,On Time
+FD20093,10.7,31,High,Clear,22,4,Bike,Weekday,Large,Medium,Delayed
+FD20094,10.5,10,Low,Rainy,21,46,Bike,Weekday,Combo,High,Delayed
+FD20095,11.7,10,High,Clear,12,14,Scooter,Weekend,Regular,Medium,Delayed
+FD20096,2.2,35,High,Clear,15,14,Bike,Weekday,Large,Low,Delayed
+FD20097,4.0,32,Medium,Clear,22,16,Bike,Weekend,Combo,Low,Delayed
+FD20098,17.6,10,Low,Rainy,13,58,Scooter,Weekend,Large,Medium,Delayed
+FD20099,15.6,7,Medium,Clear,21,3,Bike,Weekday,Combo,Medium,Delayed
+FD20100,2.8,21,Medium,Stormy,18,38,Scooter,Weekday,Regular,Medium,Delayed
+FD20101,11.3,6,Medium,Clear,15,60,Bike,Weekday,Large,Low,Delayed
+FD20102,2.8,24,Medium,Clear,20,2,Bike,Weekday,Combo,High,Delayed
+FD20103,17.4,16,High,Clear,15,39,Bicycle,Weekday,Regular,High,Delayed
+FD20104,1.0,16,Medium,Clear,22,56,Scooter,Weekend,Regular,Medium,On Time
+FD20105,15.4,35,Medium,Rainy,14,17,Bike,Weekday,Combo,Low,Delayed
+FD20106,3.1,28,Low,Clear,14,60,Bike,Weekday,Regular,Medium,On Time
+FD20107,12.4,22,Medium,Clear,14,9,Bike,Weekday,Regular,Medium,Delayed
+FD20108,1.7,31,Medium,Clear,22,34,Scooter,Weekday,Large,Medium,Delayed
+FD20109,15.1,15,Medium,Clear,10,15,Scooter,Weekday,Large,High,Delayed
+FD20110,6.1,5,High,Rainy,20,21,Scooter,Weekday,Regular,Low,Delayed
+FD20111,16.7,5,Low,Clear,12,2,Bike,Weekday,Large,High,On Time
+FD20112,12.3,31,Medium,Clear,18,1,Scooter,Weekday,Combo,High,Delayed
+FD20113,2.8,35,Low,Rainy,16,19,Scooter,Weekday,Combo,Medium,On Time
+FD20114,12.8,26,Medium,Clear,14,18,Scooter,Weekend,Regular,High,Delayed
+FD20115,14.4,9,High,Clear,19,12,Scooter,Weekday,Regular,High,Delayed
+FD20116,9.2,31,Low,Clear,11,51,Scooter,Weekday,Combo,Medium,Delayed
+FD20117,3.2,23,Medium,Stormy,19,57,Bicycle,Weekday,Regular,High,Delayed
+FD20118,15.8,18,Medium,Clear,14,38,Bike,Weekday,Combo,Medium,Delayed
+FD20119,8.1,30,Medium,Clear,10,53,Scooter,Weekday,Regular,Medium,Delayed
+FD20120,14.5,31,Medium,Clear,12,11,Bike,Weekday,Regular,Medium,Delayed
+FD20121,11.3,21,High,Clear,22,38,Bike,Weekday,Combo,Medium,Delayed
+FD20122,0.8,14,Low,Clear,20,16,Bike,Weekday,Regular,Medium,Delayed
+FD20123,7.2,15,Medium,Clear,19,30,Scooter,Weekday,Regular,Low,On Time
+FD20124,5.1,22,Low,Clear,18,3,Scooter,Weekday,Combo,Medium,Delayed
+FD20125,5.2,18,Low,Clear,17,13,Bike,Weekday,Large,Medium,On Time
+FD20126,17.8,14,Medium,Clear,17,27,Bike,Weekend,Combo,High,Delayed
+FD20127,14.2,6,Medium,Clear,19,43,Bike,Weekday,Large,Medium,Delayed
+FD20128,4.7,35,Medium,Clear,21,1,Scooter,Weekday,Regular,Medium,Delayed
+FD20129,5.5,12,Medium,Rainy,21,17,Bike,Weekday,Regular,High,Delayed
+FD20130,2.6,23,High,Rainy,12,14,Scooter,Weekday,Regular,High,Delayed
+FD20131,14.2,6,Low,Clear,21,19,Bicycle,Weekend,Large,Medium,On Time
+FD20132,7.2,30,High,Clear,11,15,Bike,Weekend,Large,Low,Delayed
+FD20133,12.7,24,Medium,Clear,13,5,Scooter,Weekend,Combo,High,Delayed
+FD20134,2.2,8,Medium,Stormy,11,24,Bike,Weekday,Regular,Medium,On Time
+FD20135,4.5,9,Low,Clear,16,49,Bike,Weekday,Regular,Medium,On Time
+FD20136,9.6,14,Medium,Clear,20,10,Scooter,Weekday,Regular,High,Delayed
+FD20137,14.1,6,Medium,Stormy,18,32,Scooter,Weekday,Large,High,Delayed
+FD20138,17.7,29,Medium,Clear,15,37,Bike,Weekend,Combo,Medium,Delayed
+FD20139,9.9,35,High,Stormy,15,29,Bike,Weekend,Regular,Medium,Delayed
+FD20140,9.5,18,High,Clear,12,36,Bicycle,Weekday,Large,Medium,Delayed
+FD20141,8.1,34,Low,Clear,19,48,Scooter,Weekend,Combo,High,Delayed
+FD20142,16.4,21,High,Clear,22,50,Bicycle,Weekday,Regular,High,Delayed
+FD20143,2.8,20,High,Clear,14,10,Bicycle,Weekend,Combo,Low,Delayed
+FD20144,2.8,6,Medium,Clear,12,54,Bike,Weekday,Regular,High,On Time
+FD20145,16.8,16,Medium,Clear,15,20,Bicycle,Weekend,Combo,High,Delayed
+FD20146,6.0,33,Low,Clear,16,19,Bike,Weekday,Combo,Medium,On Time
+FD20147,7.3,6,High,Clear,17,32,Scooter,Weekday,Large,Medium,Delayed
+FD20148,17.1,18,Medium,Clear,13,35,Scooter,Weekday,Regular,High,Delayed
+FD20149,17.6,19,Medium,Clear,10,39,Scooter,Weekend,Combo,Low,Delayed
+FD20150,9.5,6,Low,Clear,18,16,Bike,Weekday,Regular,Medium,On Time
+FD20151,4.9,14,High,Rainy,19,48,Bicycle,Weekday,Regular,Low,On Time
+FD20152,9.6,29,Medium,Clear,10,40,Scooter,Weekday,Regular,Low,Delayed
+FD20153,12.6,13,High,Clear,11,22,Scooter,Weekday,Regular,Medium,Delayed
+FD20154,17.8,30,High,Stormy,17,3,Bicycle,Weekday,Regular,Medium,Delayed
+FD20155,13.1,25,Medium,Rainy,10,8,Bicycle,Weekday,Regular,Medium,Delayed
+FD20156,6.1,34,High,Clear,14,12,Bicycle,Weekday,Combo,High,Delayed
+FD20157,8.1,7,Low,Rainy,19,21,Bike,Weekday,Combo,Medium,Delayed
+FD20158,1.5,5,High,Clear,22,6,Bicycle,Weekday,Large,Medium,On Time
+FD20159,0.8,18,Low,Rainy,10,60,Bike,Weekday,Regular,High,Delayed
+FD20160,17.5,5,Low,Clear,19,13,Bike,Weekend,Regular,Low,Delayed
+FD20161,12.9,9,Medium,Clear,13,20,Scooter,Weekend,Large,Medium,Delayed
+FD20162,6.3,29,High,Rainy,16,37,Bike,Weekday,Regular,Medium,Delayed
+FD20163,3.4,15,Medium,Clear,18,8,Bike,Weekday,Regular,High,On Time
+FD20164,15.1,11,Medium,Clear,16,18,Bike,Weekday,Regular,High,Delayed
+FD20165,17.5,6,Medium,Clear,10,55,Scooter,Weekend,Regular,Low,Delayed
+FD20166,3.8,18,Medium,Clear,21,34,Bike,Weekend,Regular,Medium,On Time
+FD20167,10.9,30,Medium,Rainy,17,39,Bike,Weekday,Regular,Low,Delayed
+FD20168,2.9,26,Medium,Clear,13,51,Bike,Weekday,Regular,High,On Time
+FD20169,1.3,27,Low,Rainy,10,50,Scooter,Weekday,Combo,Medium,Delayed
+FD20170,12.9,16,Medium,Clear,17,58,Bike,Weekend,Combo,Medium,Delayed
+FD20171,5.0,18,High,Clear,18,45,Bike,Weekday,Regular,Medium,Delayed
+FD20172,17.8,10,High,Clear,15,45,Bike,Weekend,Regular,Medium,Delayed
+FD20173,2.7,35,Low,Rainy,16,25,Bike,Weekend,Combo,Medium,Delayed
+FD20174,8.9,18,Medium,Stormy,17,1,Scooter,Weekday,Regular,High,Delayed
+FD20175,18.0,33,Medium,Stormy,13,55,Bike,Weekday,Large,High,Delayed
+FD20176,11.7,32,High,Rainy,12,6,Bike,Weekday,Combo,Medium,Delayed
+FD20177,10.9,25,High,Clear,16,58,Bike,Weekday,Combo,Medium,Delayed
+FD20178,3.5,31,Medium,Clear,10,12,Bike,Weekday,Regular,High,Delayed
+FD20179,11.8,12,Medium,Rainy,20,21,Bicycle,Weekday,Large,Medium,Delayed
+FD20180,16.1,31,Medium,Clear,22,57,Bike,Weekday,Combo,Medium,Delayed
+FD20181,6.7,19,Medium,Clear,15,57,Scooter,Weekday,Regular,High,On Time
+FD20182,8.7,5,Medium,Clear,12,39,Scooter,Weekday,Combo,Low,Delayed
+FD20183,11.8,29,Medium,Clear,22,27,Scooter,Weekday,Regular,Medium,Delayed
+FD20184,2.5,14,High,Clear,17,50,Scooter,Weekday,Regular,Medium,On Time
+FD20185,4.5,20,Medium,Clear,13,4,Bike,Weekday,Regular,High,Delayed
+FD20186,15.9,27,High,Clear,16,56,Scooter,Weekday,Regular,High,Delayed
+FD20187,16.4,12,Low,Clear,15,42,Bicycle,Weekday,Regular,Medium,On Time
+FD20188,2.5,30,High,Rainy,21,52,Bike,Weekday,Regular,High,Delayed
+FD20189,1.0,31,Low,Rainy,20,17,Bike,Weekday,Regular,Low,Delayed
+FD20190,10.7,12,Medium,Clear,10,53,Scooter,Weekend,Regular,High,Delayed
+FD20191,10.5,34,High,Clear,12,59,Bike,Weekday,Regular,Medium,Delayed
+FD20192,10.4,19,Medium,Clear,11,31,Scooter,Weekday,Regular,High,Delayed
+FD20193,2.5,22,Medium,Rainy,16,50,Scooter,Weekend,Large,High,Delayed
+FD20194,16.3,8,High,Clear,22,8,Scooter,Weekend,Regular,Low,Delayed
+FD20195,11.9,8,Low,Rainy,14,33,Bicycle,Weekday,Regular,Low,Delayed
+FD20196,8.3,30,Medium,Clear,18,16,Scooter,Weekday,Regular,Medium,Delayed
+FD20197,14.3,16,Medium,Clear,20,59,Bicycle,Weekday,Large,High,Delayed
+FD20198,4.7,19,High,Clear,14,23,Bike,Weekend,Large,High,Delayed
+FD20199,11.3,21,Medium,Rainy,21,27,Bike,Weekday,Regular,High,Delayed
+FD20200,14.1,15,Medium,Clear,20,31,Scooter,Weekday,Regular,Medium,On Time
+FD20201,10.1,8,Medium,Rainy,15,16,Scooter,Weekday,Regular,Medium,Delayed
+FD20202,0.9,34,High,Rainy,12,5,Scooter,Weekday,Regular,Low,Delayed
+FD20203,3.6,26,Low,Clear,16,46,Scooter,Weekday,Large,Low,Delayed
+FD20204,8.4,10,Medium,Rainy,15,52,Scooter,Weekday,Regular,Low,On Time
+FD20205,1.7,11,High,Clear,10,60,Scooter,Weekday,Combo,High,On Time
+FD20206,5.1,7,Medium,Clear,13,47,Bike,Weekend,Regular,Low,On Time
+FD20207,2.9,32,Low,Clear,15,23,Bike,Weekday,Regular,Low,Delayed
+FD20208,12.8,21,Low,Clear,16,8,Bike,Weekend,Regular,Medium,Delayed
+FD20209,16.6,28,Medium,Clear,20,30,Bike,Weekend,Regular,Medium,Delayed
+FD20210,3.9,20,High,Rainy,16,43,Scooter,Weekday,Combo,Medium,Delayed
+FD20211,10.6,5,Medium,Clear,15,1,Scooter,Weekday,Regular,Medium,On Time
+FD20212,8.3,23,Low,Clear,21,15,Bike,Weekday,Regular,High,Delayed
+FD20213,15.2,17,Medium,Rainy,22,14,Scooter,Weekday,Large,Low,Delayed
+FD20214,8.5,15,Medium,Stormy,12,54,Scooter,Weekday,Combo,Medium,Delayed
+FD20215,5.2,22,High,Rainy,18,35,Scooter,Weekday,Regular,Medium,Delayed
+FD20216,15.0,11,Medium,Rainy,10,31,Bike,Weekend,Regular,Medium,Delayed
+FD20217,9.5,17,High,Rainy,22,46,Scooter,Weekday,Regular,High,Delayed
+FD20218,14.5,9,High,Clear,22,31,Bike,Weekday,Regular,Low,Delayed
+FD20219,16.6,9,Medium,Rainy,20,9,Bike,Weekend,Combo,High,Delayed
+FD20220,14.8,16,Low,Rainy,19,11,Bike,Weekday,Large,High,On Time
+FD20221,8.8,26,Medium,Clear,18,36,Bike,Weekday,Regular,High,Delayed
+FD20222,12.3,23,Medium,Clear,15,50,Bike,Weekend,Large,Medium,Delayed
+FD20223,8.2,27,Medium,Rainy,17,29,Bike,Weekday,Combo,High,Delayed
+FD20224,11.1,30,Medium,Clear,11,55,Scooter,Weekday,Regular,Low,On Time
+FD20225,9.9,9,Medium,Clear,18,2,Bike,Weekday,Combo,High,Delayed
+FD20226,6.9,34,Medium,Rainy,11,34,Scooter,Weekday,Regular,Medium,On Time
+FD20227,6.9,19,Medium,Rainy,14,45,Scooter,Weekend,Regular,High,Delayed
+FD20228,0.6,19,Medium,Rainy,21,11,Bike,Weekday,Regular,High,Delayed
+FD20229,16.8,30,Medium,Clear,15,41,Scooter,Weekend,Combo,Medium,Delayed
+FD20230,4.1,34,Medium,Rainy,12,8,Scooter,Weekday,Regular,Medium,Delayed
+FD20231,9.9,20,Medium,Rainy,19,38,Scooter,Weekday,Regular,High,Delayed
+FD20232,14.7,35,Medium,Clear,11,15,Scooter,Weekday,Regular,Medium,Delayed
+FD20233,12.5,9,High,Clear,15,32,Scooter,Weekday,Regular,Medium,On Time
+FD20234,16.0,32,High,Clear,21,54,Scooter,Weekend,Regular,Low,Delayed
+FD20235,10.0,27,Medium,Clear,18,24,Bike,Weekday,Large,High,On Time
+FD20236,3.6,30,Medium,Clear,14,28,Bike,Weekday,Large,Medium,Delayed
+FD20237,17.7,29,High,Clear,15,2,Bike,Weekday,Large,Medium,Delayed
+FD20238,1.7,6,Medium,Clear,12,18,Bike,Weekday,Combo,High,On Time
+FD20239,5.1,31,High,Clear,12,23,Scooter,Weekday,Regular,Medium,Delayed
+FD20240,9.7,35,High,Rainy,19,57,Bike,Weekday,Large,High,Delayed
+FD20241,9.3,10,Medium,Clear,14,16,Bike,Weekday,Large,Medium,On Time
+FD20242,16.8,12,Medium,Clear,15,48,Bicycle,Weekday,Large,Low,Delayed
+FD20243,3.9,31,Medium,Clear,17,32,Scooter,Weekend,Combo,Low,On Time
+FD20244,13.4,26,Medium,Clear,10,34,Scooter,Weekend,Regular,Low,Delayed
+FD20245,5.7,32,Low,Rainy,20,31,Scooter,Weekday,Regular,High,Delayed
+FD20246,3.3,32,Low,Clear,14,27,Bicycle,Weekday,Combo,Medium,Delayed
+FD20247,13.0,6,Medium,Clear,22,58,Bike,Weekday,Large,Medium,On Time
+FD20248,5.8,12,Medium,Clear,19,13,Scooter,Weekend,Combo,Medium,Delayed
+FD20249,5.9,19,Low,Clear,16,15,Scooter,Weekend,Regular,Medium,Delayed
+FD20250,5.0,25,Medium,Clear,17,17,Bike,Weekday,Large,Medium,Delayed
+FD20251,11.7,26,High,Clear,22,18,Bike,Weekday,Regular,Low,Delayed
+FD20252,2.9,15,Low,Clear,19,40,Scooter,Weekend,Large,High,Delayed
+FD20253,4.4,22,Medium,Rainy,18,36,Scooter,Weekday,Combo,Medium,Delayed
+FD20254,17.3,11,Low,Stormy,17,59,Bike,Weekday,Regular,Medium,Delayed
+FD20255,8.2,27,Medium,Clear,17,59,Bike,Weekday,Large,Low,On Time
+FD20256,16.1,25,Medium,Rainy,17,60,Bike,Weekend,Regular,High,Delayed
+FD20257,17.1,25,Medium,Clear,12,19,Bike,Weekday,Regular,Medium,On Time
+FD20258,15.1,33,Medium,Clear,12,48,Scooter,Weekday,Regular,Medium,Delayed
+FD20259,6.2,13,High,Clear,18,56,Scooter,Weekday,Regular,Medium,On Time
+FD20260,6.4,18,Medium,Stormy,12,14,Bike,Weekday,Regular,Low,Delayed
+FD20261,14.8,23,Medium,Clear,15,60,Bike,Weekday,Regular,Low,Delayed
+FD20262,16.4,31,Medium,Clear,21,58,Bike,Weekday,Regular,High,Delayed
+FD20263,16.5,27,Low,Clear,17,45,Scooter,Weekend,Large,Low,Delayed
+FD20264,15.4,21,Low,Rainy,20,38,Bike,Weekend,Large,Medium,Delayed
+FD20265,4.1,6,Medium,Rainy,20,57,Bicycle,Weekday,Regular,Low,Delayed
+FD20266,10.2,23,Low,Clear,15,13,Bike,Weekday,Large,Medium,On Time
+FD20267,2.7,12,High,Clear,10,43,Bike,Weekday,Large,Medium,Delayed
+FD20268,7.7,24,High,Clear,21,36,Bike,Weekday,Combo,Low,Delayed
+FD20269,1.7,18,High,Stormy,14,19,Bike,Weekday,Regular,High,Delayed
+FD20270,9.5,10,Medium,Clear,12,60,Bike,Weekday,Regular,Medium,On Time
+FD20271,5.0,35,Medium,Clear,17,53,Bike,Weekday,Regular,Medium,Delayed
+FD20272,16.2,19,Medium,Clear,11,53,Bike,Weekday,Large,High,Delayed
+FD20273,1.3,5,Medium,Rainy,15,15,Scooter,Weekday,Large,Medium,On Time
+FD20274,5.8,29,High,Clear,12,13,Bicycle,Weekday,Regular,High,Delayed
+FD20275,8.0,9,Medium,Rainy,22,43,Bike,Weekday,Regular,Medium,On Time
+FD20276,15.7,31,Low,Rainy,13,33,Scooter,Weekday,Combo,Low,Delayed
+FD20277,1.5,20,Medium,Clear,19,11,Bike,Weekday,Combo,Medium,On Time
+FD20278,2.7,10,Medium,Clear,14,15,Bike,Weekday,Regular,High,On Time
+FD20279,6.4,8,Medium,Clear,15,19,Scooter,Weekday,Combo,Low,On Time
+FD20280,15.7,27,High,Rainy,21,13,Bike,Weekend,Regular,Low,Delayed
+FD20281,13.9,19,Medium,Rainy,12,12,Bike,Weekend,Large,Medium,Delayed
+FD20282,11.7,5,Medium,Stormy,11,2,Scooter,Weekday,Large,Medium,Delayed
+FD20283,7.8,35,Medium,Rainy,13,40,Scooter,Weekday,Regular,High,Delayed
+FD20284,8.8,25,High,Clear,22,59,Bicycle,Weekday,Combo,High,Delayed
+FD20285,13.9,17,Low,Clear,17,35,Scooter,Weekday,Combo,High,Delayed
+FD20286,4.1,8,Medium,Rainy,10,19,Scooter,Weekday,Combo,Medium,On Time
+FD20287,15.2,31,Medium,Clear,12,15,Bike,Weekday,Regular,Medium,Delayed
+FD20288,16.3,29,Low,Clear,20,44,Bicycle,Weekend,Combo,Medium,Delayed
+FD20289,11.7,23,High,Rainy,19,31,Bike,Weekday,Regular,Low,Delayed
+FD20290,15.8,35,Low,Clear,10,16,Bike,Weekday,Regular,Medium,Delayed
+FD20291,1.7,32,Low,Rainy,13,1,Scooter,Weekday,Large,Low,On Time
+FD20292,4.7,31,Low,Clear,19,19,Bike,Weekday,Regular,High,On Time
+FD20293,3.0,14,Medium,Clear,21,44,Bike,Weekday,Regular,Low,Delayed
+FD20294,1.6,25,High,Stormy,22,10,Scooter,Weekday,Regular,Medium,Delayed
+FD20295,11.8,20,Low,Clear,12,35,Bike,Weekday,Large,Medium,Delayed
+FD20296,17.1,5,High,Clear,18,43,Bicycle,Weekday,Combo,High,Delayed
+FD20297,17.8,35,Low,Rainy,10,19,Bike,Weekday,Regular,Low,Delayed
+FD20298,14.4,11,Low,Rainy,22,9,Bicycle,Weekday,Regular,Medium,Delayed
+FD20299,6.8,16,Medium,Clear,15,34,Scooter,Weekday,Combo,High,Delayed
+FD20300,16.2,26,Medium,Clear,10,17,Scooter,Weekday,Regular,Low,Delayed
+FD20301,4.5,17,Low,Clear,14,26,Bike,Weekday,Regular,Medium,On Time
+FD20302,8.9,7,Low,Clear,10,1,Bicycle,Weekday,Regular,High,On Time
+FD20303,1.4,11,Medium,Rainy,13,6,Bike,Weekday,Regular,Medium,On Time
+FD20304,13.3,16,High,Clear,13,31,Bike,Weekday,Large,High,Delayed
+FD20305,9.4,32,Medium,Clear,11,31,Scooter,Weekday,Regular,Medium,Delayed
+FD20306,4.7,13,Low,Clear,12,8,Scooter,Weekday,Regular,Medium,On Time
+FD20307,0.9,7,Medium,Clear,16,20,Bicycle,Weekday,Combo,High,Delayed
+FD20308,3.6,29,High,Clear,22,34,Bike,Weekday,Regular,High,Delayed
+FD20309,16.5,15,Low,Clear,18,40,Bike,Weekday,Large,Low,Delayed
+FD20310,5.0,33,Medium,Clear,20,40,Bike,Weekday,Combo,High,Delayed
+FD20311,3.2,12,Medium,Rainy,16,36,Bike,Weekday,Regular,Medium,On Time
+FD20312,11.9,15,Medium,Clear,22,12,Bike,Weekend,Large,Medium,Delayed
+FD20313,11.9,29,Low,Clear,12,33,Bike,Weekend,Large,High,Delayed
+FD20314,9.5,16,Low,Clear,15,45,Bike,Weekday,Combo,High,On Time
+FD20315,6.7,20,Medium,Clear,20,52,Bike,Weekday,Regular,Medium,On Time
+FD20316,10.5,29,Low,Clear,12,56,Bike,Weekday,Regular,Medium,Delayed
+FD20317,9.0,20,Low,Clear,21,1,Bike,Weekday,Regular,High,On Time
+FD20318,6.9,18,Medium,Clear,16,44,Scooter,Weekday,Combo,High,On Time
+FD20319,13.7,22,Low,Clear,19,9,Bike,Weekday,Combo,Low,Delayed
+FD20320,11.9,27,Medium,Clear,17,57,Bike,Weekday,Regular,Medium,Delayed
+FD20321,1.8,30,High,Clear,12,32,Bike,Weekday,Regular,Medium,Delayed
+FD20322,4.3,14,Medium,Clear,21,30,Scooter,Weekday,Regular,Medium,On Time
+FD20323,4.0,14,Medium,Clear,18,26,Bicycle,Weekday,Regular,Medium,On Time
+FD20324,9.3,22,Medium,Clear,16,15,Bike,Weekday,Combo,Medium,Delayed
+FD20325,16.6,23,Medium,Rainy,16,4,Bike,Weekend,Large,High,Delayed
+FD20326,4.8,27,High,Clear,18,12,Scooter,Weekday,Large,Low,On Time
+FD20327,4.1,5,Medium,Clear,16,17,Bike,Weekday,Regular,Low,On Time
+FD20328,17.8,16,Low,Rainy,14,26,Bike,Weekday,Regular,Medium,Delayed
+FD20329,1.3,14,Low,Rainy,22,58,Scooter,Weekday,Large,Low,On Time
+FD20330,14.8,30,Medium,Clear,17,24,Scooter,Weekend,Combo,Medium,Delayed
+FD20331,10.3,7,Medium,Stormy,11,52,Scooter,Weekday,Regular,Medium,Delayed
+FD20332,10.4,9,Low,Clear,15,21,Scooter,Weekday,Regular,Medium,Delayed
+FD20333,4.8,27,High,Clear,13,5,Scooter,Weekday,Combo,Medium,On Time
+FD20334,11.1,31,Medium,Clear,10,50,Bike,Weekday,Regular,Medium,Delayed
+FD20335,4.0,27,Medium,Rainy,16,4,Bicycle,Weekday,Combo,High,Delayed
+FD20336,13.9,26,Medium,Rainy,11,7,Bike,Weekday,Regular,Low,Delayed
+FD20337,11.2,9,Medium,Clear,21,25,Bicycle,Weekend,Regular,Low,Delayed
+FD20338,14.0,9,Low,Clear,18,43,Bicycle,Weekday,Regular,Medium,On Time
+FD20339,3.7,23,Medium,Rainy,21,19,Bike,Weekday,Regular,Low,Delayed
+FD20340,7.5,28,Low,Clear,13,25,Bike,Weekend,Regular,High,Delayed
+FD20341,17.2,32,Low,Clear,11,34,Bike,Weekday,Combo,Medium,Delayed
+FD20342,17.7,28,Medium,Clear,18,42,Bike,Weekday,Large,Medium,Delayed
+FD20343,1.8,35,Medium,Rainy,18,32,Scooter,Weekday,Combo,Medium,Delayed
+FD20344,14.5,18,Low,Clear,10,59,Scooter,Weekend,Regular,Low,Delayed
+FD20345,3.2,23,High,Clear,21,46,Scooter,Weekday,Large,Low,On Time
+FD20346,1.8,24,Medium,Stormy,19,22,Bike,Weekday,Regular,Medium,On Time
+FD20347,14.7,29,Medium,Clear,14,7,Bicycle,Weekday,Regular,Low,Delayed
+FD20348,1.9,30,Low,Clear,10,26,Scooter,Weekday,Regular,Low,On Time
+FD20349,12.3,7,Medium,Clear,13,15,Scooter,Weekday,Regular,Medium,On Time
+FD20350,12.0,21,Medium,Clear,10,55,Scooter,Weekday,Combo,Medium,Delayed
+FD20351,9.6,31,Low,Clear,20,48,Scooter,Weekday,Regular,Medium,On Time
+FD20352,1.7,28,High,Clear,21,17,Bike,Weekday,Combo,Medium,On Time
+FD20353,7.7,22,Medium,Rainy,18,56,Bike,Weekend,Regular,Medium,On Time
+FD20354,5.7,35,Medium,Clear,11,47,Bicycle,Weekday,Regular,Medium,Delayed
+FD20355,9.7,18,Medium,Clear,18,11,Bike,Weekday,Regular,Low,Delayed
+FD20356,16.9,7,Medium,Clear,20,55,Scooter,Weekday,Regular,High,Delayed
+FD20357,14.5,19,Low,Rainy,18,46,Bike,Weekend,Regular,Medium,Delayed
+FD20358,15.2,17,High,Clear,22,46,Scooter,Weekday,Regular,Medium,Delayed
+FD20359,1.7,29,Low,Rainy,15,12,Bike,Weekend,Large,Medium,Delayed
+FD20360,11.8,27,Low,Clear,17,45,Bike,Weekday,Regular,Medium,On Time
+FD20361,1.8,35,Low,Clear,22,16,Bike,Weekday,Regular,Medium,On Time
+FD20362,4.3,29,Medium,Rainy,15,47,Scooter,Weekend,Regular,Medium,Delayed
+FD20363,9.3,10,Medium,Clear,12,46,Bike,Weekday,Regular,Medium,Delayed
+FD20364,2.0,24,Low,Rainy,16,47,Bike,Weekday,Regular,Low,Delayed
+FD20365,2.0,19,Medium,Clear,17,48,Bike,Weekend,Large,Low,On Time
+FD20366,7.6,12,Low,Rainy,17,35,Bicycle,Weekend,Regular,High,Delayed
+FD20367,11.2,29,Medium,Rainy,10,18,Bicycle,Weekend,Combo,High,Delayed
+FD20368,8.1,24,Low,Clear,12,3,Bike,Weekday,Large,Medium,Delayed
+FD20369,1.3,19,High,Clear,21,24,Bike,Weekday,Large,Medium,Delayed
+FD20370,7.4,6,High,Clear,13,49,Bike,Weekday,Regular,High,On Time
+FD20371,6.4,25,Medium,Clear,14,37,Scooter,Weekday,Regular,Medium,Delayed
+FD20372,8.9,19,Medium,Clear,20,41,Scooter,Weekend,Combo,High,Delayed
+FD20373,8.9,24,High,Clear,20,21,Bike,Weekend,Regular,Medium,On Time
+FD20374,0.9,18,Medium,Rainy,19,26,Scooter,Weekday,Combo,High,Delayed
+FD20375,16.4,32,Low,Rainy,15,57,Scooter,Weekend,Regular,Low,Delayed
+FD20376,16.4,10,Low,Stormy,17,22,Bike,Weekday,Regular,Medium,Delayed
+FD20377,13.9,6,Medium,Clear,15,58,Scooter,Weekday,Regular,High,On Time
+FD20378,15.9,32,Low,Clear,11,44,Scooter,Weekend,Regular,High,On Time
+FD20379,10.3,21,Medium,Clear,22,39,Scooter,Weekday,Large,Medium,On Time
+FD20380,7.4,20,Low,Clear,20,1,Scooter,Weekday,Large,Medium,On Time
+FD20381,4.4,8,Low,Clear,14,32,Scooter,Weekday,Large,High,Delayed
+FD20382,10.0,13,High,Clear,12,7,Scooter,Weekday,Large,Medium,Delayed
+FD20383,12.3,10,Medium,Rainy,17,46,Scooter,Weekday,Regular,Medium,Delayed
+FD20384,12.0,18,Medium,Rainy,16,27,Scooter,Weekday,Regular,Low,Delayed
+FD20385,3.3,19,Medium,Clear,15,30,Bike,Weekend,Regular,Medium,On Time
+FD20386,7.4,30,Low,Clear,13,19,Bike,Weekend,Combo,High,Delayed
+FD20387,11.3,15,High,Clear,11,8,Bike,Weekend,Regular,High,Delayed
+FD20388,8.1,12,Medium,Stormy,19,35,Bike,Weekday,Regular,Low,On Time
+FD20389,7.6,29,Medium,Clear,16,13,Scooter,Weekday,Combo,Medium,Delayed
+FD20390,15.2,11,Medium,Rainy,10,45,Bike,Weekday,Large,High,Delayed
+FD20391,6.9,33,Medium,Rainy,13,45,Scooter,Weekday,Regular,Medium,Delayed
+FD20392,14.0,25,High,Rainy,21,34,Scooter,Weekday,Regular,Low,On Time
+FD20393,9.5,21,Medium,Clear,11,37,Bike,Weekend,Combo,Medium,On Time
+FD20394,5.2,20,Medium,Clear,11,49,Scooter,Weekend,Combo,Medium,On Time
+FD20395,12.2,16,High,Rainy,18,55,Scooter,Weekday,Regular,High,Delayed
+FD20396,9.8,11,Medium,Rainy,11,30,Bike,Weekend,Regular,Medium,Delayed
+FD20397,5.9,29,Medium,Clear,10,52,Bike,Weekend,Large,Medium,Delayed
+FD20398,17.4,20,Low,Clear,14,60,Bike,Weekday,Regular,High,Delayed
+FD20399,12.3,33,Medium,Clear,17,30,Bike,Weekday,Regular,High,Delayed
+FD20400,4.4,26,Medium,Rainy,22,27,Bike,Weekday,Regular,High,On Time
+FD20401,15.4,9,Medium,Clear,11,4,Scooter,Weekend,Regular,Medium,Delayed
+FD20402,14.8,35,Medium,Stormy,17,3,Scooter,Weekday,Regular,Medium,Delayed
+FD20403,2.6,8,Medium,Clear,10,17,Scooter,Weekday,Regular,Medium,On Time
+FD20404,3.5,28,Medium,Clear,10,33,Scooter,Weekend,Large,Medium,On Time
+FD20405,8.3,27,Medium,Clear,11,8,Scooter,Weekday,Regular,Medium,On Time
+FD20406,15.4,19,Low,Rainy,10,36,Scooter,Weekday,Combo,Low,On Time
+FD20407,7.5,19,Low,Rainy,21,8,Bicycle,Weekend,Combo,Medium,Delayed
+FD20408,10.1,31,High,Rainy,15,49,Scooter,Weekday,Regular,Medium,Delayed
+FD20409,7.4,20,Medium,Rainy,20,4,Bike,Weekday,Regular,High,Delayed
+FD20410,10.4,15,Low,Rainy,17,15,Scooter,Weekend,Combo,Medium,Delayed
+FD20411,12.2,34,Low,Clear,22,12,Scooter,Weekday,Regular,High,Delayed
+FD20412,6.4,17,Medium,Rainy,17,6,Scooter,Weekday,Regular,Medium,Delayed
+FD20413,1.2,5,Medium,Clear,13,15,Scooter,Weekday,Combo,Low,On Time
+FD20414,17.3,30,Medium,Rainy,13,21,Bike,Weekend,Large,Low,Delayed
+FD20415,15.3,5,Low,Rainy,10,45,Bike,Weekday,Regular,High,Delayed
+FD20416,6.8,28,Medium,Clear,15,43,Scooter,Weekday,Regular,Medium,On Time
+FD20417,4.9,32,Medium,Rainy,17,48,Bike,Weekday,Large,Medium,Delayed
+FD20418,17.5,15,Medium,Clear,14,47,Bike,Weekday,Regular,Low,On Time
+FD20419,8.1,9,Low,Clear,18,8,Bike,Weekend,Regular,High,On Time
+FD20420,7.1,5,Medium,Clear,19,21,Scooter,Weekday,Large,Medium,On Time
+FD20421,15.5,33,Medium,Stormy,17,48,Scooter,Weekday,Regular,Low,Delayed
+FD20422,13.0,33,Medium,Rainy,12,41,Bike,Weekday,Regular,Medium,Delayed
+FD20423,8.3,7,Medium,Clear,22,38,Bike,Weekend,Large,High,Delayed
+FD20424,4.3,8,High,Stormy,21,47,Bike,Weekend,Regular,Medium,On Time
+FD20425,11.3,28,Medium,Rainy,17,55,Bike,Weekday,Regular,High,Delayed
+FD20426,2.8,19,Medium,Clear,22,41,Bike,Weekday,Regular,High,On Time
+FD20427,9.6,32,Low,Clear,18,18,Bicycle,Weekend,Regular,Medium,Delayed
+FD20428,15.6,16,Medium,Clear,18,1,Scooter,Weekend,Combo,Low,Delayed
+FD20429,6.3,6,Medium,Clear,20,35,Scooter,Weekday,Regular,Medium,On Time
+FD20430,8.6,24,Low,Rainy,16,1,Bike,Weekday,Regular,Medium,On Time
+FD20431,8.4,7,Medium,Clear,19,32,Scooter,Weekday,Regular,Medium,On Time
+FD20432,14.6,34,Low,Rainy,13,48,Scooter,Weekday,Large,High,Delayed
+FD20433,5.0,13,High,Rainy,13,39,Scooter,Weekday,Regular,Medium,Delayed
+FD20434,3.6,18,Medium,Clear,17,12,Scooter,Weekday,Regular,Medium,On Time
+FD20435,16.7,11,Low,Rainy,18,39,Bike,Weekend,Regular,Medium,Delayed
+FD20436,12.0,7,Medium,Clear,12,58,Bike,Weekday,Combo,Low,On Time
+FD20437,14.1,30,High,Rainy,12,13,Scooter,Weekday,Regular,Medium,Delayed
+FD20438,5.8,15,Low,Clear,19,14,Bicycle,Weekday,Regular,High,On Time
+FD20439,6.5,24,Medium,Rainy,12,22,Bicycle,Weekday,Regular,Medium,On Time
+FD20440,10.9,15,Low,Clear,17,28,Bike,Weekday,Combo,Low,On Time
+FD20441,17.8,31,High,Clear,11,52,Bike,Weekend,Regular,Low,Delayed
+FD20442,10.8,30,Low,Rainy,21,15,Bike,Weekday,Regular,Low,Delayed
+FD20443,3.7,34,Low,Clear,17,46,Bike,Weekday,Regular,Low,Delayed
+FD20444,11.8,20,Medium,Clear,12,1,Scooter,Weekday,Regular,Medium,Delayed
+FD20445,5.1,9,Medium,Clear,22,60,Bike,Weekend,Combo,High,On Time
+FD20446,6.7,13,Medium,Clear,17,35,Bicycle,Weekday,Large,Medium,Delayed
+FD20447,14.2,10,Medium,Clear,11,44,Scooter,Weekday,Combo,Medium,Delayed
+FD20448,6.4,34,Low,Clear,14,56,Bicycle,Weekday,Large,Low,Delayed
+FD20449,3.7,15,Low,Clear,22,47,Bicycle,Weekend,Regular,Medium,Delayed
+FD20450,8.7,8,High,Rainy,19,34,Scooter,Weekend,Large,High,Delayed
+FD20451,10.7,10,High,Clear,16,54,Bike,Weekday,Regular,Medium,Delayed
+FD20452,16.5,25,Low,Rainy,17,14,Bike,Weekday,Regular,Medium,Delayed
+FD20453,6.5,22,Low,Rainy,16,34,Bike,Weekend,Large,Medium,Delayed
+FD20454,1.6,24,Medium,Rainy,18,2,Scooter,Weekend,Regular,Medium,Delayed
+FD20455,1.8,33,Medium,Clear,17,4,Scooter,Weekday,Regular,High,On Time
+FD20456,0.5,23,High,Clear,11,46,Bicycle,Weekday,Combo,Low,On Time
+FD20457,6.2,27,High,Clear,21,56,Scooter,Weekday,Large,High,Delayed
+FD20458,1.0,26,Medium,Rainy,15,45,Scooter,Weekday,Regular,Medium,On Time
+FD20459,6.8,9,High,Clear,16,1,Bicycle,Weekday,Regular,Medium,Delayed
+FD20460,1.0,33,Medium,Clear,22,40,Bike,Weekday,Regular,High,Delayed
+FD20461,8.3,32,High,Rainy,16,12,Scooter,Weekday,Regular,High,Delayed
+FD20462,15.5,13,Medium,Clear,16,13,Bicycle,Weekday,Large,Medium,Delayed
+FD20463,1.7,31,High,Clear,19,5,Scooter,Weekday,Regular,Medium,Delayed
+FD20464,13.7,14,Medium,Clear,10,27,Scooter,Weekday,Large,Medium,Delayed
+FD20465,4.8,7,Low,Stormy,14,16,Bike,Weekday,Combo,High,Delayed
+FD20466,5.5,34,High,Clear,22,15,Bike,Weekday,Combo,Low,On Time
+FD20467,14.4,5,Medium,Clear,20,27,Bike,Weekday,Regular,Low,Delayed
+FD20468,1.7,32,High,Clear,12,43,Bicycle,Weekday,Regular,Medium,Delayed
+FD20469,7.6,6,Medium,Rainy,15,29,Scooter,Weekday,Regular,Medium,On Time
+FD20470,2.5,22,Medium,Clear,21,54,Scooter,Weekday,Combo,Low,Delayed
+FD20471,9.8,18,High,Rainy,18,56,Bike,Weekday,Regular,Medium,On Time
+FD20472,2.3,31,Low,Rainy,18,8,Bike,Weekend,Regular,Low,On Time
+FD20473,17.0,19,Low,Rainy,13,3,Bike,Weekday,Combo,Low,Delayed
+FD20474,4.1,7,Low,Clear,18,47,Bike,Weekend,Regular,High,On Time
+FD20475,5.7,19,Low,Clear,11,9,Bike,Weekday,Large,High,On Time
+FD20476,14.4,31,Medium,Clear,13,46,Scooter,Weekend,Regular,Medium,Delayed
+FD20477,17.5,12,Medium,Clear,12,36,Bike,Weekday,Regular,Medium,Delayed
+FD20478,5.8,15,Low,Rainy,19,4,Scooter,Weekday,Regular,Low,Delayed
+FD20479,14.8,17,High,Clear,14,20,Bike,Weekday,Regular,Medium,Delayed
+FD20480,9.3,24,High,Clear,15,17,Bike,Weekend,Combo,Low,Delayed
+FD20481,11.9,18,Medium,Clear,19,31,Scooter,Weekday,Regular,High,Delayed
+FD20482,6.7,15,Medium,Clear,19,36,Scooter,Weekday,Regular,Medium,On Time
+FD20483,10.3,29,Low,Clear,11,33,Bike,Weekend,Regular,Medium,On Time
+FD20484,15.4,7,High,Rainy,13,24,Scooter,Weekday,Regular,High,Delayed
+FD20485,14.8,15,Low,Clear,22,59,Scooter,Weekday,Regular,Medium,On Time
+FD20486,13.5,17,Medium,Rainy,17,37,Bike,Weekday,Regular,Medium,Delayed
+FD20487,4.0,6,Medium,Clear,20,12,Bike,Weekend,Combo,Medium,Delayed
+FD20488,0.6,28,Medium,Clear,17,51,Scooter,Weekend,Regular,Low,On Time
+FD20489,7.2,18,Medium,Clear,18,60,Bike,Weekend,Regular,High,Delayed
+FD20490,1.7,18,Low,Rainy,13,25,Bike,Weekend,Combo,Medium,On Time
+FD20491,5.5,32,Low,Clear,13,4,Scooter,Weekend,Combo,Medium,Delayed
+FD20492,16.2,22,Medium,Clear,13,35,Scooter,Weekday,Combo,High,Delayed
+FD20493,11.3,8,Medium,Clear,18,53,Bike,Weekday,Regular,Low,On Time
+FD20494,6.4,12,Medium,Rainy,20,27,Scooter,Weekday,Combo,Low,On Time
+FD20495,8.4,15,Medium,Clear,12,18,Bike,Weekday,Large,Low,On Time
+FD20496,2.5,30,Medium,Clear,19,29,Scooter,Weekday,Regular,Medium,Delayed
+FD20497,14.2,31,High,Stormy,13,13,Bike,Weekday,Combo,Medium,Delayed
+FD20498,13.2,16,Medium,Clear,13,8,Bike,Weekday,Large,High,Delayed
+FD20499,9.6,25,Medium,Clear,14,14,Bike,Weekend,Regular,Medium,Delayed
+FD20500,2.2,25,Medium,Clear,15,10,Scooter,Weekend,Combo,High,On Time
+FD20501,5.7,33,High,Rainy,14,51,Scooter,Weekday,Regular,High,Delayed
+FD20502,14.6,27,Low,Clear,12,57,Bike,Weekday,Regular,High,Delayed
+FD20503,6.5,18,Low,Clear,21,49,Scooter,Weekend,Combo,Medium,Delayed
+FD20504,8.3,30,Medium,Clear,12,5,Scooter,Weekday,Regular,Low,On Time
+FD20505,3.5,25,Medium,Clear,13,33,Bike,Weekday,Combo,Medium,On Time
+FD20506,4.3,7,Low,Rainy,20,33,Bike,Weekday,Large,High,Delayed
+FD20507,11.9,23,High,Clear,18,4,Scooter,Weekday,Regular,Medium,Delayed
+FD20508,4.6,13,Medium,Clear,20,5,Bike,Weekday,Regular,Medium,Delayed
+FD20509,17.8,25,Medium,Clear,22,15,Bike,Weekday,Combo,Medium,Delayed
+FD20510,6.7,5,Low,Rainy,19,14,Scooter,Weekend,Combo,High,Delayed
+FD20511,2.9,27,High,Clear,22,21,Scooter,Weekday,Large,Low,On Time
+FD20512,15.3,17,High,Clear,16,38,Scooter,Weekday,Regular,Medium,Delayed
+FD20513,16.0,5,High,Rainy,10,24,Bike,Weekday,Large,High,Delayed
+FD20514,16.5,21,Low,Stormy,14,27,Bicycle,Weekday,Regular,High,Delayed
+FD20515,14.5,25,High,Rainy,18,22,Scooter,Weekday,Combo,Medium,Delayed
+FD20516,17.2,11,Medium,Clear,22,59,Bike,Weekday,Large,Medium,On Time
+FD20517,11.5,31,Medium,Clear,16,55,Bike,Weekday,Combo,High,On Time
+FD20518,16.1,28,Low,Clear,12,21,Bicycle,Weekday,Regular,Medium,On Time
+FD20519,17.7,22,Medium,Clear,12,41,Bicycle,Weekday,Combo,High,Delayed
+FD20520,0.9,17,Medium,Clear,16,3,Bike,Weekday,Regular,Medium,On Time
+FD20521,2.4,10,Low,Clear,17,50,Bicycle,Weekday,Combo,Medium,On Time
+FD20522,1.5,30,Medium,Clear,20,7,Scooter,Weekday,Regular,Low,On Time
+FD20523,17.8,13,Low,Clear,21,21,Bike,Weekday,Regular,High,Delayed
+FD20524,7.4,31,Low,Clear,14,4,Bike,Weekday,Large,Medium,Delayed
+FD20525,9.8,28,Low,Clear,21,13,Bike,Weekday,Regular,Medium,Delayed
+FD20526,17.4,6,Medium,Clear,12,25,Bike,Weekday,Regular,High,On Time
+FD20527,3.9,8,High,Clear,16,50,Bike,Weekend,Combo,Low,Delayed
+FD20528,8.7,20,High,Rainy,17,35,Scooter,Weekend,Combo,High,Delayed
+FD20529,15.1,23,Medium,Clear,20,25,Bike,Weekday,Combo,High,Delayed
+FD20530,13.6,32,Medium,Rainy,22,30,Bike,Weekday,Combo,High,Delayed
+FD20531,1.3,24,Medium,Clear,11,40,Bike,Weekday,Combo,Low,On Time
+FD20532,6.4,28,Medium,Rainy,11,8,Scooter,Weekday,Large,Low,Delayed
+FD20533,16.8,18,Medium,Rainy,18,37,Bike,Weekend,Regular,Medium,Delayed
+FD20534,16.6,16,Medium,Clear,10,7,Bicycle,Weekday,Regular,High,Delayed
+FD20535,5.4,33,Medium,Clear,15,34,Scooter,Weekday,Regular,Medium,Delayed
+FD20536,10.4,29,High,Clear,11,44,Bike,Weekday,Regular,High,Delayed
+FD20537,17.1,25,Medium,Clear,17,38,Bicycle,Weekend,Combo,Medium,Delayed
+FD20538,10.8,15,Medium,Clear,17,55,Bike,Weekday,Large,Medium,Delayed
+FD20539,17.2,10,Low,Rainy,14,26,Bike,Weekday,Combo,High,On Time
+FD20540,2.3,17,Medium,Clear,21,52,Scooter,Weekend,Regular,Medium,On Time
+FD20541,6.3,27,Low,Rainy,14,26,Bike,Weekend,Combo,Medium,Delayed
+FD20542,12.8,22,Low,Rainy,14,39,Bike,Weekday,Combo,Medium,Delayed
+FD20543,0.5,30,Low,Clear,13,47,Bicycle,Weekend,Regular,Medium,On Time
+FD20544,8.0,11,Medium,Clear,17,38,Bicycle,Weekday,Combo,Medium,Delayed
+FD20545,4.9,9,High,Clear,17,54,Bike,Weekday,Large,Medium,Delayed
+FD20546,1.6,30,High,Clear,13,19,Scooter,Weekend,Combo,Low,Delayed
+FD20547,13.0,10,High,Rainy,14,59,Scooter,Weekend,Large,Medium,Delayed
+FD20548,6.3,7,Medium,Clear,16,19,Bicycle,Weekend,Combo,Low,Delayed
+FD20549,9.7,18,Medium,Clear,16,8,Bike,Weekday,Regular,Medium,Delayed
+FD20550,6.1,33,Low,Clear,20,53,Bike,Weekday,Large,Medium,On Time
+FD20551,0.7,5,High,Clear,19,26,Bike,Weekday,Large,High,On Time
+FD20552,11.5,8,High,Clear,22,10,Bike,Weekday,Combo,Low,On Time
+FD20553,6.1,33,High,Clear,13,24,Scooter,Weekday,Combo,Medium,Delayed
+FD20554,17.9,17,Low,Rainy,21,57,Scooter,Weekend,Combo,High,Delayed
+FD20555,10.0,15,Low,Clear,19,29,Scooter,Weekday,Regular,Medium,On Time
+FD20556,2.3,12,High,Rainy,19,34,Scooter,Weekday,Regular,Medium,Delayed
+FD20557,1.0,33,Low,Clear,12,58,Bike,Weekday,Regular,Medium,On Time
+FD20558,12.1,32,Medium,Clear,10,19,Scooter,Weekend,Combo,High,Delayed
+FD20559,13.5,26,High,Rainy,17,21,Scooter,Weekend,Large,High,Delayed
+FD20560,17.2,16,High,Rainy,18,54,Bike,Weekday,Regular,Low,Delayed
+FD20561,15.3,15,Medium,Clear,19,37,Scooter,Weekday,Regular,Medium,Delayed
+FD20562,2.1,5,Medium,Clear,10,38,Scooter,Weekday,Regular,Low,On Time
+FD20563,9.3,13,Low,Clear,16,7,Scooter,Weekday,Large,High,Delayed
+FD20564,13.0,22,Medium,Clear,20,10,Scooter,Weekday,Combo,Low,Delayed
+FD20565,8.1,10,Medium,Clear,16,22,Scooter,Weekday,Large,Medium,On Time
+FD20566,11.8,8,Low,Clear,20,49,Scooter,Weekday,Regular,Medium,On Time
+FD20567,5.8,12,Low,Stormy,14,9,Scooter,Weekday,Regular,Low,Delayed
+FD20568,2.8,21,Medium,Clear,19,29,Bike,Weekday,Regular,High,On Time
+FD20569,10.0,10,Medium,Clear,13,34,Scooter,Weekday,Regular,Low,On Time
+FD20570,13.5,11,Medium,Rainy,15,18,Bike,Weekday,Regular,Medium,Delayed
+FD20571,8.2,8,High,Clear,13,5,Bike,Weekday,Regular,Medium,Delayed
+FD20572,12.9,10,High,Clear,16,7,Bike,Weekday,Combo,Medium,Delayed
+FD20573,2.9,30,High,Clear,12,23,Bike,Weekday,Combo,Medium,Delayed
+FD20574,5.7,13,High,Rainy,15,3,Scooter,Weekday,Combo,Medium,Delayed
+FD20575,4.3,15,Medium,Clear,18,3,Scooter,Weekday,Combo,Medium,Delayed
+FD20576,17.6,6,High,Clear,16,28,Bike,Weekday,Combo,Low,On Time
+FD20577,6.3,13,High,Rainy,22,1,Scooter,Weekday,Regular,High,Delayed
+FD20578,9.2,29,Low,Clear,11,40,Bike,Weekday,Regular,High,Delayed
+FD20579,6.8,30,Medium,Stormy,16,33,Bike,Weekend,Large,Medium,Delayed
+FD20580,2.7,16,High,Rainy,13,37,Bike,Weekday,Regular,Medium,On Time
+FD20581,12.9,30,High,Clear,11,6,Scooter,Weekday,Large,High,On Time
+FD20582,10.8,24,High,Clear,19,36,Scooter,Weekday,Regular,High,Delayed
+FD20583,3.3,11,High,Clear,18,7,Scooter,Weekend,Regular,Medium,Delayed
+FD20584,10.3,16,Medium,Clear,18,5,Bicycle,Weekday,Combo,Medium,Delayed
+FD20585,3.1,22,Low,Clear,22,24,Bicycle,Weekend,Combo,Medium,Delayed
+FD20586,1.4,29,Low,Clear,13,58,Bike,Weekday,Regular,Medium,On Time
+FD20587,3.8,9,Low,Clear,15,44,Bicycle,Weekday,Regular,Medium,On Time
+FD20588,4.3,31,Low,Rainy,17,17,Scooter,Weekend,Large,Low,Delayed
+FD20589,17.2,29,Low,Rainy,17,36,Scooter,Weekday,Regular,Medium,Delayed
+FD20590,4.5,18,Medium,Clear,21,59,Bicycle,Weekday,Regular,Medium,On Time
+FD20591,15.5,20,Low,Rainy,14,9,Bike,Weekday,Large,Medium,Delayed
+FD20592,13.2,34,Medium,Clear,17,3,Bike,Weekend,Regular,Medium,Delayed
+FD20593,1.6,6,Medium,Rainy,12,31,Scooter,Weekday,Regular,Medium,On Time
+FD20594,4.5,34,Medium,Clear,19,55,Scooter,Weekday,Regular,Medium,Delayed
+FD20595,8.6,10,Low,Clear,17,3,Bike,Weekday,Regular,Medium,On Time
+FD20596,12.9,26,Medium,Clear,15,10,Scooter,Weekday,Combo,Medium,Delayed
+FD20597,12.2,31,Medium,Clear,20,49,Bike,Weekday,Combo,Low,Delayed
+FD20598,16.6,5,High,Clear,20,31,Scooter,Weekday,Regular,Medium,Delayed
+FD20599,16.9,28,Medium,Clear,21,18,Bike,Weekday,Regular,Medium,Delayed
+FD20600,17.2,24,Medium,Clear,22,28,Bike,Weekend,Combo,High,Delayed
